@@ -1,0 +1,14 @@
+:host {
+  display: block;
+  box-sizing: border-box;
+  width: 150px;
+  padding: 12px;
+  border: 2px solid #ff4f8b;
+  border-radius: 10px;
+  background-color: white;
+  text-align: center;
+}
+
+:host(:hover) {
+  background-color: #ffe3ee;
+}

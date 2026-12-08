@@ -1,0 +1,15 @@
+:host {
+  display: block;
+  padding: 20px;
+  background-color: #1d1b4c;
+  color: white;
+  text-align: center;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
