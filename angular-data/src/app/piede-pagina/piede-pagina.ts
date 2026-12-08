@@ -8,8 +8,9 @@ import { Component } from '@angular/core';
 })
 export class PiedePagina {
 luogo: string;
-
+sponsor: string;
 constructor() {
   this.luogo = 'milano';
+  this.sponsor = 'anastasia', 'ahmed', 'tartarugaa';
 }
 }
